@@ -1,0 +1,20 @@
+# Data Augmentation GANs
+* [Learning from Simulated and Unsupervised Images through Adversarial Training (Dec 2016)](https://arxiv.org/abs/1612.07828)
+  * the first instance of Data Augmentation GANs that I know of. 
+  * By a team at Apple, and the main focus sounds quite similar to a FaceID feature.
+* [Enabling Dark Energy Science with Deep Generative Models of Galaxy Images (Sept 2016)](https://arxiv.org/abs/1609.05796)
+  * Not quite data augmentation, but close enough. A great combination of a CS/ML expert and an astronomy weak lensing expert
+  * Lots of practical advice for dealing with astronomy images (e.g. "it's hard to generate good-enough images using a continuous conditional variable -- instead you want to use a different adversary" to paraphase).
+
+* [Data Augmentation Generative Adversarial Networks (Nov 2017)](https://arxiv.org/abs/1711.04340)
+  * Pretty clear from the name.
+  * _Seems_ to clearly show that DA GANs can give better results for vanilla classification
+  * Has some more advanced, extended applications of DA GANs, but I don't know enough about things like "Matching Networks" to really make any sense of the results.
+
+
+# Training GANs
+ * [Deconvolution and Checkerboard Artifacts (Oct 2017)](https://distill.pub/2016/deconv-checkerboard/)
+   * Why I don't use deconvolution layers in my generator anymore. I got _real bad_ checkerboard artifacts.
+ * [Improved Techniques for Training GANs (June 2016)](https://arxiv.org/pdf/1606.03498.pdf)
+   * Check out it's "minibatch discrimation" section (3.2)
+   * I haven't read it, but saw it cited
