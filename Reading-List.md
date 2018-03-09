@@ -23,3 +23,10 @@
  * [Improved Techniques for Training GANs (June 2016)](https://arxiv.org/pdf/1606.03498.pdf)
    * Check out it's "minibatch discrimation" section (3.2)
    * I haven't read it, but saw it cited
+
+# Data Augmentation, more generally
+ * [ImageNet Classification with Deep Convolutional
+Neural Networks (2012)](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
+   * Section 4.1 gives a simple explanation of traditional data augmentation
+ * [`keras` documentation for `ImageDataGenerator`](https://keras.io/preprocessing/image/)
+   * An okay out-of-the-box implementation of traditional data augmentation.
