@@ -12,6 +12,10 @@
   * _Seems_ to clearly show that DA GANs can give better results for vanilla classification
   * Has some more advanced, extended applications of DA GANs, but I don't know enough about things like "Matching Networks" to really make any sense of the results.
 
+* [Data Augmentation in Emotion Classification Using Generative Adversarial Networks
+ (Nov 2017)](https://arxiv.org/abs/1711.00648)
+  * I haven't check it out yet, but it sounds relevant.
+
 
 # Training GANs
  * [Deconvolution and Checkerboard Artifacts (Oct 2017)](https://distill.pub/2016/deconv-checkerboard/)
