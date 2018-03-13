@@ -23,6 +23,8 @@
  * [Improved Techniques for Training GANs (June 2016)](https://arxiv.org/pdf/1606.03498.pdf)
    * Check out it's "minibatch discrimation" section (3.2)
    * I haven't read it, but saw it cited
+ * [NIPS 2016 Tutorial: Generative Adversarial Networks](https://arxiv.org/abs/1701.00160)
+   * A pretty thorough description of GANs by Ian Goodfellow
 
 # Data Augmentation, more generally
  * [ImageNet Classification with Deep Convolutional
