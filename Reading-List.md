@@ -1,7 +1,7 @@
 # Data Augmentation GANs
 * [Learning from Simulated and Unsupervised Images through Adversarial Training (Dec 2016)](https://arxiv.org/abs/1612.07828)
   * the first instance of Data Augmentation GANs that I know of. 
-  * By a team at Apple, and the main focus sounds quite similar to a FaceID feature.
+  * By a team at Apple, and the main focus sounds quite similar to a FaceID feature (or for [accessibility](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/gazespeak-1.pdf) which I hadn't known of before) 
 * [Enabling Dark Energy Science with Deep Generative Models of Galaxy Images (Sept 2016)](https://arxiv.org/abs/1609.05796)
   * Not quite data augmentation, but close enough. A great combination of a CS/ML expert and an astronomy weak lensing expert
   * Lots of practical advice for dealing with astronomy images (e.g. "it's hard to generate good-enough images using a continuous conditional variable -- instead you want to use a different adversary" to paraphase).
